@@ -43,5 +43,6 @@ Corrections and additions should identify the source title and explain chronolog
 
 - [`timeline.schema.json`](timeline.schema.json) describes the event format.
 - [`docs/story-order.md`](docs/story-order.md) summarizes the current in-universe order.
+- [`watch-order.json`](watch-order.json) records the reported 69-title Disney+ Complete Timeline viewing order.
 - [`docs/chronology-sources.md`](docs/chronology-sources.md) explains sources and date handling.
 - [`rattle/src/lib.rs`](rattle/src/lib.rs) starts the Rattle implementation.

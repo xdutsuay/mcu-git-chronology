@@ -1,6 +1,6 @@
 # MCU story order in this dataset
 
-This is an in-universe reading order for the project's current event anchors. The year and season are more reliable than the normalized month/day in `timeline.json`; those ISO timestamps are sorting anchors when the cited source gives only a broad period. See [chronology sources and method](chronology-sources.md) for how sources are weighed.
+This is an in-universe reading order for the project's current event anchors. The year and season are more reliable than the normalized month/day in `timeline.json`; those ISO timestamps are sorting anchors when the cited source gives only a broad period. For the full title-level viewing sequence currently reported for Disney+, see [`watch-order.json`](../watch-order.json). A viewing list can place multiverse and out-of-time stories for context, so it is not a scene-by-scene chronology. See [chronology sources and method](chronology-sources.md) for how sources are weighed.
 
 | Story period | Main Earth-616 sequence | Release order can differ |
 | --- | --- | --- |
