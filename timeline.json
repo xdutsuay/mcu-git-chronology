@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "project": "mcu-git-chronology",
+  "events": [
+    {
+      "id": "evt-1943-super-soldier",
+      "title": "Steve Rogers receives the super-soldier serum",
+      "universe": "earth-616",
+      "event_date": "1943-06-01T12:00:00Z",
+      "release": {"title": "Captain America: The First Avenger", "year": 2011, "phase": 1},
+      "release_date": "2011-07-22",
+      "git": {"branch": "main", "action": "commit", "message": "feat(1943): create the first super soldier"},
+      "state_changes": {
+        "characters/steve-rogers.json": {"status": "super-soldier", "affiliation": "SSR"},
+        "artifacts/super-soldier-serum.json": {"status": "administered", "recipient": "steve-rogers"}
+      },
+      "tags": ["origin/super-soldier"],
+      "sources": [{"type": "film", "title": "Captain America: The First Avenger"}],
+      "certainty": "approximate"
+    },
+    {
+      "id": "evt-1995-captain-marvel",
+      "title": "Carol Danvers returns to Earth",
+      "universe": "earth-616",
+      "event_date": "1995-01-01T12:00:00Z",
+      "release": {"title": "Captain Marvel", "year": 2019, "phase": 3},
+      "release_date": "2019-03-08",
+      "git": {"branch": "main", "action": "commit", "message": "feat(1995): carol danvers returns to earth"},
+      "parent_events": ["evt-1943-super-soldier"],
+      "state_changes": {"characters/carol-danvers.json": {"status": "active", "affiliation": "independent"}},
+      "sources": [{"type": "film", "title": "Captain Marvel"}],
+      "certainty": "year-level-anchor"
+    },
+    {
+      "id": "evt-2008-iron-man",
+      "title": "Tony Stark becomes Iron Man",
+      "universe": "earth-616",
+      "event_date": "2008-01-01T12:00:00Z",
+      "release": {"title": "Iron Man", "year": 2008, "phase": 1},
+      "release_date": "2008-05-02",
+      "git": {"branch": "main", "action": "commit", "message": "feat(2008): tony stark becomes iron man"},
+      "parent_events": ["evt-1995-captain-marvel"],
+      "state_changes": {"characters/tony-stark.json": {"status": "active", "affiliation": "Stark Industries"}},
+      "tags": ["milestone/iron-man"],
+      "sources": [{"type": "film", "title": "Iron Man"}],
+      "certainty": "year-level-anchor"
+    },
+    {
+      "id": "evt-2012-avengers",
+      "title": "The Avengers defend New York",
+      "universe": "earth-616",
+      "event_date": "2012-05-04T12:00:00Z",
+      "release": {"title": "The Avengers", "year": 2012, "phase": 1},
+      "release_date": "2012-05-04",
+      "git": {"branch": "main", "action": "commit", "message": "feat(2012): assemble the avengers"},
+      "parent_events": ["evt-2008-iron-man"],
+      "state_changes": {
+        "characters/tony-stark.json": {"status": "active", "affiliation": "Avengers"},
+        "characters/steve-rogers.json": {"status": "active", "affiliation": "Avengers"},
+        "artifacts/tesseract.json": {"location": "Asgard", "custodian": "Thor"}
+      },
+      "tags": ["milestone/avengers-assemble"],
+      "sources": [{"type": "film", "title": "The Avengers"}],
+      "certainty": "approximate"
+    },
+    {
+      "id": "evt-2012-loki-escape",
+      "title": "Loki escapes with the Tesseract",
+      "universe": "earth-616-branch-loki-2012",
+      "event_date": "2012-05-04T13:00:00Z",
+      "release": {"title": "Avengers: Endgame", "year": 2019, "phase": 3},
+      "release_date": "2019-04-26",
+      "git": {"branch": "nexus/loki-2012", "action": "timeline_divergence", "message": "branch(2012): loki escapes with the tesseract"},
+      "parent_events": ["evt-2012-avengers"],
+      "state_changes": {"artifacts/tesseract.json": {"location": "unknown", "custodian": "Loki"}},
+      "sources": [{"type": "film", "title": "Avengers: Endgame"}],
+      "certainty": "depicted-event"
+    }
+  ]
+}
