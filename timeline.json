@@ -42,6 +42,54 @@
       "certainty": "approximate"
     },
     {
+      "id": "evt-1965-fantastic-four",
+      "title": "The Fantastic Four defend Earth-828",
+      "universe": "earth-828",
+      "event_date": "1965-07-01T12:00:00Z",
+      "event_period": "1960s; the exact year is not established",
+      "release": {
+        "title": "The Fantastic Four: First Steps",
+        "year": 2025,
+        "phase": 6
+      },
+      "git": {
+        "branch": "universe/earth-828",
+        "action": "branch",
+        "message": "branch(1960s): open the earth-828 history"
+      },
+      "state_changes": {
+        "characters/reed-richards.json": {
+          "status": "active",
+          "affiliation": "Fantastic Four"
+        },
+        "characters/sue-storm.json": {
+          "status": "active",
+          "affiliation": "Fantastic Four"
+        },
+        "characters/johnny-storm.json": {
+          "status": "active",
+          "affiliation": "Fantastic Four"
+        },
+        "characters/ben-grimm.json": {
+          "status": "active",
+          "affiliation": "Fantastic Four"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Approximate decade midpoint used only as a sorting anchor; Earth-828 is not Earth-616."
+    },
+    {
       "id": "evt-1995-captain-marvel",
       "title": "Carol Danvers returns to Earth",
       "universe": "earth-616",
@@ -1467,6 +1515,551 @@
           "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
         }
       ]
+    },
+    {
+      "id": "evt-2026-quantumania",
+      "title": "Scott Lang and Hope van Dyne confront Kang in the Quantum Realm",
+      "universe": "earth-616",
+      "event_date": "2026-01-15T12:00:00Z",
+      "event_period": "2025–2026 estimates differ; placed after the 2025 holiday special in the current Disney+ order",
+      "chronology_order": 0,
+      "release": {
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "year": 2023,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2026): confront kang in the quantum realm"
+      },
+      "state_changes": {
+        "characters/scott-lang.json": {
+          "status": "active",
+          "identity": "Ant-Man",
+          "affiliation": "Avengers"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Approximate year; chronology sources disagree."
+    },
+    {
+      "id": "evt-2026-guardians-vol-3",
+      "title": "The Guardians rescue Rocket",
+      "universe": "earth-616",
+      "event_date": "2026-02-15T12:00:00Z",
+      "event_period": "After the 2025 Holiday Special; estimated late 2025 or 2026",
+      "chronology_order": 1,
+      "release": {
+        "title": "Guardians of the Galaxy Vol. 3",
+        "year": 2023,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2026): the guardians rescue rocket"
+      },
+      "state_changes": {
+        "characters/rocket.json": {
+          "status": "active",
+          "affiliation": "Guardians of the Galaxy"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Approximate year; chronology sources disagree."
+    },
+    {
+      "id": "evt-2026-secret-invasion",
+      "title": "Nick Fury uncovers the Skrull invasion",
+      "universe": "earth-616",
+      "event_date": "2026-03-15T12:00:00Z",
+      "event_period": "Present-day MCU; reported as 2025 or 2026, and after Guardians Vol. 3 in Disney+ order",
+      "chronology_order": 2,
+      "release": {
+        "title": "Secret Invasion",
+        "year": 2023,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2026): fury uncovers the skrull invasion"
+      },
+      "state_changes": {
+        "characters/nick-fury.json": {
+          "status": "active",
+          "location": "Earth"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-project-note",
+          "title": "Marvel project profile describes the series as present-day MCU",
+          "url": "https://lumiere-a.akamaihd.net/v1/documents/secret_invasion_project_profile_4-3-23_d8f29a6e.pdf"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Present-day is official; the year is unresolved."
+    },
+    {
+      "id": "evt-2026-the-marvels",
+      "title": "Carol Danvers, Monica Rambeau, and Kamala Khan join forces",
+      "universe": "earth-616",
+      "event_date": "2026-05-15T12:00:00Z",
+      "event_period": "After Secret Invasion in the current Disney+ title order; exact year remains uncertain",
+      "chronology_order": 3,
+      "release": {
+        "title": "The Marvels",
+        "year": 2023,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2026): the marvels join forces"
+      },
+      "state_changes": {
+        "characters/carol-danvers.json": {
+          "status": "active",
+          "affiliation": "independent"
+        },
+        "characters/kamala-khan.json": {
+          "status": "active",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ],
+      "certainty": "Order placement is sourced; the date is approximate."
+    },
+    {
+      "id": "evt-2026-agatha-all-along",
+      "title": "Agatha Harkness escapes the Westview spell",
+      "universe": "earth-616",
+      "event_date": "2026-10-15T12:00:00Z",
+      "event_period": "Autumn 2026; about three years after WandaVision",
+      "release": {
+        "title": "Agatha All Along",
+        "year": 2024,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2026): agatha escapes the westview spell"
+      },
+      "state_changes": {
+        "characters/agatha-harkness.json": {
+          "status": "active",
+          "identity": "witch",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2026-daredevil-born-again-s1",
+      "title": "Matt Murdock and Wilson Fisk collide again",
+      "universe": "earth-616",
+      "event_date": "2026-12-15T12:00:00Z",
+      "event_period": "Late 2026–early 2027; the prologue begins earlier",
+      "release": {
+        "title": "Daredevil: Born Again, season 1",
+        "year": 2025,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2026): matt murdock and fisk collide again"
+      },
+      "state_changes": {
+        "characters/matt-murdock.json": {
+          "status": "active",
+          "identity": "Daredevil",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Main story period approximate; episodes are not split into separate events."
+    },
+    {
+      "id": "evt-2027-brave-new-world",
+      "title": "Sam Wilson responds to a global crisis as Captain America",
+      "universe": "earth-616",
+      "event_date": "2027-01-15T12:00:00Z",
+      "event_period": "Begins in 2026; much of the story likely takes place in 2027",
+      "chronology_order": 0,
+      "release": {
+        "title": "Captain America: Brave New World",
+        "year": 2025,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2027): sam wilson answers a global crisis"
+      },
+      "state_changes": {
+        "characters/sam-wilson.json": {
+          "status": "active",
+          "identity": "Captain America",
+          "affiliation": "United States government"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2027-wonder-man",
+      "title": "Simon Williams lands the Wonder Man role",
+      "universe": "earth-616",
+      "event_date": "2027-04-15T12:00:00Z",
+      "event_period": "Audition begins in late 2025; most events fall around 2027, with an undated later premiere",
+      "chronology_order": 1,
+      "release": {
+        "title": "Wonder Man",
+        "year": 2026,
+        "phase": 6
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2027): simon williams lands wonder man"
+      },
+      "state_changes": {
+        "characters/simon-williams.json": {
+          "status": "active",
+          "identity": "Wonder Man",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Most episodes are around 2027; the final time jump makes exact placement uncertain."
+    },
+    {
+      "id": "evt-2027-thunderbolts",
+      "title": "The Thunderbolts become the New Avengers",
+      "universe": "earth-616",
+      "event_date": "2027-06-15T12:00:00Z",
+      "event_period": "2027; follows Captain America: Brave New World",
+      "release": {
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2027): form the new avengers"
+      },
+      "state_changes": {
+        "characters/yelena-belova.json": {
+          "status": "active",
+          "affiliation": "New Avengers"
+        }
+      },
+      "tags": [
+        "milestone/new-avengers"
+      ],
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2027-daredevil-born-again-s2",
+      "title": "Wilson Fisk's crackdown escalates in New York",
+      "universe": "earth-616",
+      "event_date": "2027-10-15T12:00:00Z",
+      "event_period": "Autumn 2027; about six months after season 1",
+      "release": {
+        "title": "Daredevil: Born Again, season 2",
+        "year": 2026,
+        "phase": 6
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2027): fisk escalates his crackdown"
+      },
+      "state_changes": {
+        "characters/matt-murdock.json": {
+          "status": "active",
+          "identity": "Daredevil",
+          "affiliation": "resistance"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/marvel-studios-mcu-timeline-replace-final-show"
+        }
+      ],
+      "certainty": "Season-level anchor; story spans a period, not a single day."
+    },
+    {
+      "id": "evt-2027-punisher-one-last-kill",
+      "title": "Frank Castle returns to the streets",
+      "universe": "earth-616",
+      "event_date": "2027-11-15T12:00:00Z",
+      "event_period": "Around 2027; the special occurs before and during Born Again season 2",
+      "release": {
+        "title": "The Punisher: One Last Kill",
+        "year": 2026,
+        "phase": 6
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2027): frank castle returns to the streets"
+      },
+      "state_changes": {
+        "characters/frank-castle.json": {
+          "status": "active",
+          "identity": "Punisher",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/marvel-studios-mcu-timeline-replace-final-show"
+        }
+      ],
+      "certainty": "The special overlaps Born Again season 2; exact episode-level order is not modeled."
+    },
+    {
+      "id": "evt-2028-brand-new-day",
+      "title": "Peter Parker returns four years after No Way Home",
+      "universe": "earth-616",
+      "event_date": "2028-07-15T12:00:00Z",
+      "event_period": "2028; approximately four years after No Way Home",
+      "release": {
+        "title": "Spider-Man: Brand New Day",
+        "year": 2026,
+        "phase": 6
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2028): peter parker returns four years later"
+      },
+      "state_changes": {
+        "characters/peter-parker.json": {
+          "status": "active",
+          "identity": "Spider-Man",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Year-level anchor inferred from the stated four-year gap."
+    },
+    {
+      "id": "evt-2028-thunderbolts-future",
+      "title": "A future message signals the next Avengers crisis",
+      "universe": "earth-616",
+      "event_date": "2028-08-15T12:00:00Z",
+      "event_period": "Fourteen months after Thunderbolts*; 2028",
+      "release": {
+        "title": "Thunderbolts*",
+        "year": 2025,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2028): receive a future warning"
+      },
+      "state_changes": {},
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronology through Avengers: Doomsday, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ],
+      "certainty": "Post-credit scene; approximate month normalized from the 14-month jump."
+    },
+    {
+      "id": "evt-2028-doomsday",
+      "title": "The Earth-616 story reaches the Doomsday crossover",
+      "universe": "earth-616",
+      "event_date": "2028-08-15T13:00:00Z",
+      "event_period": "2028; the Earth-616 thread begins during the Thunderbolts* post-credit scene and the film spans multiple universes",
+      "release": {
+        "title": "Avengers: Doomsday",
+        "year": 2026,
+        "phase": 6
+      },
+      "chronology_order": 1,
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2028): begin the doomsday crossover"
+      },
+      "state_changes": {},
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronology through Avengers: Doomsday, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ],
+      "certainty": "Multi-universe story; this anchor covers only the Earth-616 thread."
+    },
+    {
+      "id": "evt-2028-visionquest",
+      "title": "Vision continues his story in the present-day MCU",
+      "universe": "earth-616",
+      "event_date": "2028-10-15T12:00:00Z",
+      "event_period": "Around 2028; same year as Spider-Man: Brand New Day, after Agatha All Along",
+      "release": {
+        "title": "VisionQuest",
+        "year": 2026,
+        "phase": 6
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2028): vision resumes his story"
+      },
+      "state_changes": {
+        "characters/vision.json": {
+          "status": "active",
+          "identity": "White Vision",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "VisionQuest timeline interview, via TechRadar",
+          "url": "https://www.techradar.com/streaming/disney-plus/visionquest-marvel-timeline"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Year-level placement; no exact date established."
     }
   ]
 }
