@@ -1,1 +1,7 @@
-{"id":"carol-danvers","name":"Carol Danvers","status":"active","affiliation":"independent","universe":"earth-616"}
+{
+  "id": "carol-danvers",
+  "name": "Carol Danvers",
+  "status": "active",
+  "affiliation": "independent",
+  "universe": "earth-616"
+}

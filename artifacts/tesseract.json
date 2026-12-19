@@ -1,1 +1,7 @@
-{"id":"tesseract","name":"Tesseract","location":"unknown","custodian":"unknown","universe":"earth-616"}
+{
+  "id": "tesseract",
+  "name": "Tesseract",
+  "location": "unknown",
+  "custodian": "Loki",
+  "universe": "earth-616"
+}

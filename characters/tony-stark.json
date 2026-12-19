@@ -1,1 +1,7 @@
-{"id":"tony-stark","name":"Tony Stark","status":"active","affiliation":"Avengers","universe":"earth-616"}
+{
+  "id": "tony-stark",
+  "name": "Tony Stark",
+  "status": "deceased",
+  "affiliation": "Avengers",
+  "universe": "earth-616"
+}
