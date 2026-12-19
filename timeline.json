@@ -8,15 +8,37 @@
       "universe": "earth-616",
       "event_date": "1943-06-01T12:00:00Z",
       "event_period": "June 1943 (the film's broader story continues through March 1945)",
-      "release": {"title": "Captain America: The First Avenger", "year": 2011, "phase": 1},
-      "release_date": "2011-07-22",
-      "git": {"branch": "main", "action": "commit", "message": "feat(1943): create the first super soldier"},
-      "state_changes": {
-        "characters/steve-rogers.json": {"status": "super-soldier", "affiliation": "SSR"},
-        "artifacts/super-soldier-serum.json": {"status": "administered", "recipient": "steve-rogers"}
+      "release": {
+        "title": "Captain America: The First Avenger",
+        "year": 2011,
+        "phase": 1
       },
-      "tags": ["origin/super-soldier"],
-      "sources": [{"type": "film", "title": "Captain America: The First Avenger", "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"}],
+      "release_date": "2011-07-22",
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(1943): create the first super soldier"
+      },
+      "state_changes": {
+        "characters/steve-rogers.json": {
+          "status": "super-soldier",
+          "affiliation": "SSR"
+        },
+        "artifacts/super-soldier-serum.json": {
+          "status": "administered",
+          "recipient": "steve-rogers"
+        }
+      },
+      "tags": [
+        "origin/super-soldier"
+      ],
+      "sources": [
+        {
+          "type": "film",
+          "title": "Captain America: The First Avenger",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ],
       "certainty": "approximate"
     },
     {
@@ -25,12 +47,33 @@
       "universe": "earth-616",
       "event_date": "1995-07-15T12:00:00Z",
       "event_period": "Summer 1995",
-      "release": {"title": "Captain Marvel", "year": 2019, "phase": 3},
+      "release": {
+        "title": "Captain Marvel",
+        "year": 2019,
+        "phase": 3
+      },
       "release_date": "2019-03-08",
-      "git": {"branch": "main", "action": "commit", "message": "feat(1995): carol danvers returns to earth"},
-      "parent_events": ["evt-1943-super-soldier"],
-      "state_changes": {"characters/carol-danvers.json": {"status": "active", "affiliation": "independent"}},
-      "sources": [{"type": "film", "title": "Captain Marvel", "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"}],
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(1995): carol danvers returns to earth"
+      },
+      "parent_events": [
+        "evt-1943-super-soldier"
+      ],
+      "state_changes": {
+        "characters/carol-danvers.json": {
+          "status": "active",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "film",
+          "title": "Captain Marvel",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ],
       "certainty": "year-level-anchor"
     },
     {
@@ -39,14 +82,146 @@
       "universe": "earth-616",
       "event_date": "2008-04-15T12:00:00Z",
       "event_period": "Spring 2008",
-      "release": {"title": "Iron Man", "year": 2008, "phase": 1},
+      "release": {
+        "title": "Iron Man",
+        "year": 2008,
+        "phase": 1
+      },
       "release_date": "2008-05-02",
-      "git": {"branch": "main", "action": "commit", "message": "feat(2008): tony stark becomes iron man"},
-      "parent_events": ["evt-1995-captain-marvel"],
-      "state_changes": {"characters/tony-stark.json": {"status": "active", "affiliation": "Stark Industries"}},
-      "tags": ["milestone/iron-man"],
-      "sources": [{"type": "film", "title": "Iron Man", "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"}],
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2008): tony stark becomes iron man"
+      },
+      "parent_events": [
+        "evt-1995-captain-marvel"
+      ],
+      "state_changes": {
+        "characters/tony-stark.json": {
+          "status": "active",
+          "affiliation": "Stark Industries"
+        }
+      },
+      "tags": [
+        "milestone/iron-man"
+      ],
+      "sources": [
+        {
+          "type": "film",
+          "title": "Iron Man",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ],
       "certainty": "year-level-anchor"
+    },
+    {
+      "id": "evt-2010-iron-man-2",
+      "title": "Tony Stark faces the palladium crisis",
+      "universe": "earth-616",
+      "event_date": "2010-04-15T12:00:00Z",
+      "event_period": "Spring 2010",
+      "chronology_order": 0,
+      "release": {
+        "title": "Iron Man 2",
+        "year": 2010,
+        "phase": 1
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2010): tony stark faces the palladium crisis"
+      },
+      "state_changes": {},
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2010-incredible-hulk",
+      "title": "Bruce Banner becomes the Hulk",
+      "universe": "earth-616",
+      "event_date": "2010-04-15T12:00:00Z",
+      "event_period": "Spring 2010; placed in the same Fury's Big Week window as Iron Man 2 and Thor",
+      "chronology_order": 1,
+      "release": {
+        "title": "The Incredible Hulk",
+        "year": 2008,
+        "phase": 1
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2010): bruce banner becomes the hulk"
+      },
+      "state_changes": {
+        "characters/bruce-banner.json": {
+          "status": "active",
+          "identity": "Hulk",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2010-thor",
+      "title": "Thor is banished to Earth and regains Mjolnir",
+      "universe": "earth-616",
+      "event_date": "2010-04-15T12:00:00Z",
+      "event_period": "Spring 2010; same broad week as Iron Man 2 and The Incredible Hulk",
+      "chronology_order": 2,
+      "release": {
+        "title": "Thor",
+        "year": 2011,
+        "phase": 1
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2010): thor returns to heroism"
+      },
+      "state_changes": {
+        "characters/thor.json": {
+          "status": "active",
+          "affiliation": "Asgard"
+        },
+        "artifacts/mjolnir.json": {
+          "custodian": "Thor",
+          "location": "Asgard",
+          "status": "intact"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
     },
     {
       "id": "evt-2012-avengers",
@@ -54,18 +229,45 @@
       "universe": "earth-616",
       "event_date": "2012-04-15T12:00:00Z",
       "event_period": "Spring 2012",
-      "release": {"title": "The Avengers", "year": 2012, "phase": 1},
-      "release_date": "2012-05-04",
-      "git": {"branch": "main", "action": "commit", "message": "feat(2012): assemble the avengers"},
-      "chronology_order": 0,
-      "parent_events": ["evt-2008-iron-man"],
-      "state_changes": {
-        "characters/tony-stark.json": {"status": "active", "affiliation": "Avengers"},
-        "characters/steve-rogers.json": {"status": "active", "affiliation": "Avengers"},
-        "artifacts/tesseract.json": {"location": "Asgard", "custodian": "Thor"}
+      "release": {
+        "title": "The Avengers",
+        "year": 2012,
+        "phase": 1
       },
-      "tags": ["milestone/avengers-assemble"],
-      "sources": [{"type": "film", "title": "The Avengers", "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"}],
+      "release_date": "2012-05-04",
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2012): assemble the avengers"
+      },
+      "chronology_order": 0,
+      "parent_events": [
+        "evt-2008-iron-man"
+      ],
+      "state_changes": {
+        "characters/tony-stark.json": {
+          "status": "active",
+          "affiliation": "Avengers"
+        },
+        "characters/steve-rogers.json": {
+          "status": "active",
+          "affiliation": "Avengers"
+        },
+        "artifacts/tesseract.json": {
+          "location": "Asgard",
+          "custodian": "Thor"
+        }
+      },
+      "tags": [
+        "milestone/avengers-assemble"
+      ],
+      "sources": [
+        {
+          "type": "film",
+          "title": "The Avengers",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ],
       "certainty": "approximate"
     },
     {
@@ -74,14 +276,599 @@
       "universe": "earth-616-branch-loki-2012",
       "event_date": "2012-04-15T12:00:00Z",
       "event_period": "Spring 2012; Loki's escape creates a divergent branch",
-      "release": {"title": "Avengers: Endgame", "year": 2019, "phase": 3},
+      "release": {
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "phase": 3
+      },
       "release_date": "2019-04-26",
-      "git": {"branch": "nexus/loki-2012", "action": "timeline_divergence", "message": "branch(2012): loki escapes with the tesseract"},
+      "git": {
+        "branch": "nexus/loki-2012",
+        "action": "timeline_divergence",
+        "message": "branch(2012): loki escapes with the tesseract"
+      },
       "chronology_order": 1,
-      "parent_events": ["evt-2012-avengers"],
-      "state_changes": {"artifacts/tesseract.json": {"location": "unknown", "custodian": "Loki"}},
-      "sources": [{"type": "film", "title": "Avengers: Endgame", "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"}],
+      "parent_events": [
+        "evt-2012-avengers"
+      ],
+      "state_changes": {
+        "artifacts/tesseract.json": {
+          "location": "unknown",
+          "custodian": "Loki"
+        }
+      },
+      "sources": [
+        {
+          "type": "film",
+          "title": "Avengers: Endgame",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ],
       "certainty": "depicted-event"
+    },
+    {
+      "id": "evt-2013-thor-dark-world",
+      "title": "The Aether is revealed as an Infinity Stone",
+      "universe": "earth-616",
+      "event_date": "2013-10-15T12:00:00Z",
+      "event_period": "Autumn 2013",
+      "release": {
+        "title": "Thor: The Dark World",
+        "year": 2013,
+        "phase": 2
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2013): reveal the aether"
+      },
+      "state_changes": {
+        "artifacts/aether.json": {
+          "identity": "Reality Stone",
+          "custodian": "The Collector",
+          "location": "Knowhere"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2013-iron-man-3",
+      "title": "Tony Stark confronts the Mandarin crisis",
+      "universe": "earth-616",
+      "event_date": "2013-12-15T12:00:00Z",
+      "event_period": "December 2013",
+      "release": {
+        "title": "Iron Man 3",
+        "year": 2013,
+        "phase": 2
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2013): tony stark survives the mandarin crisis"
+      },
+      "state_changes": {
+        "characters/tony-stark.json": {
+          "status": "active",
+          "affiliation": "Stark Industries"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2014-winter-soldier",
+      "title": "S.H.I.E.L.D. falls after the HYDRA revelation",
+      "universe": "earth-616",
+      "event_date": "2014-04-15T12:00:00Z",
+      "event_period": "Spring 2014",
+      "release": {
+        "title": "Captain America: The Winter Soldier",
+        "year": 2014,
+        "phase": 2
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2014): expose hydra inside shield"
+      },
+      "state_changes": {
+        "characters/steve-rogers.json": {
+          "status": "active",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2014-guardians",
+      "title": "The Guardians form around the Power Stone",
+      "universe": "earth-616",
+      "event_date": "2014-07-15T12:00:00Z",
+      "event_period": "Summer 2014",
+      "release": {
+        "title": "Guardians of the Galaxy",
+        "year": 2014,
+        "phase": 2
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2014): form the guardians of the galaxy"
+      },
+      "state_changes": {
+        "artifacts/orb.json": {
+          "identity": "Power Stone",
+          "custodian": "Nova Corps",
+          "location": "Xandar"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2014-guardians-vol-2",
+      "title": "The Guardians face Ego",
+      "universe": "earth-616",
+      "event_date": "2014-10-15T12:00:00Z",
+      "event_period": "Autumn 2014",
+      "release": {
+        "title": "Guardians of the Galaxy Vol. 2",
+        "year": 2017,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2014): the guardians confront ego"
+      },
+      "state_changes": {},
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2015-age-of-ultron",
+      "title": "The Avengers stop Ultron in Sokovia",
+      "universe": "earth-616",
+      "event_date": "2015-04-15T12:00:00Z",
+      "event_period": "Spring 2015",
+      "release": {
+        "title": "Avengers: Age of Ultron",
+        "year": 2015,
+        "phase": 2
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2015): stop ultron in sokovia"
+      },
+      "state_changes": {
+        "characters/tony-stark.json": {
+          "status": "active",
+          "affiliation": "Avengers"
+        },
+        "characters/steve-rogers.json": {
+          "status": "active",
+          "affiliation": "Avengers"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2015-ant-man",
+      "title": "Scott Lang becomes Ant-Man",
+      "universe": "earth-616",
+      "event_date": "2015-07-15T12:00:00Z",
+      "event_period": "Summer 2015",
+      "release": {
+        "title": "Ant-Man",
+        "year": 2015,
+        "phase": 2
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2015): scott lang becomes ant-man"
+      },
+      "state_changes": {
+        "characters/scott-lang.json": {
+          "status": "active",
+          "identity": "Ant-Man",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2016-civil-war",
+      "title": "The Sokovia Accords split the Avengers",
+      "universe": "earth-616",
+      "event_date": "2016-04-15T12:00:00Z",
+      "event_period": "Spring 2016",
+      "release": {
+        "title": "Captain America: Civil War",
+        "year": 2016,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2016): split the avengers over the accords"
+      },
+      "state_changes": {
+        "characters/steve-rogers.json": {
+          "status": "active",
+          "affiliation": "Rogers faction"
+        },
+        "characters/tony-stark.json": {
+          "status": "active",
+          "affiliation": "Stark faction"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ],
+      "certainty": "The disagreement is a character/team-state change, not a timeline branch or Git merge conflict."
+    },
+    {
+      "id": "evt-2016-black-widow",
+      "title": "Natasha Romanoff goes on the run",
+      "universe": "earth-616",
+      "event_date": "2016-06-15T12:00:00Z",
+      "event_period": "Spring–Summer 2016; after Civil War",
+      "release": {
+        "title": "Black Widow",
+        "year": 2021,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2016): natasha romanoff goes on the run"
+      },
+      "state_changes": {
+        "characters/natasha-romanoff.json": {
+          "status": "active",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2016-black-panther",
+      "title": "T'Challa returns to Wakanda",
+      "universe": "earth-616",
+      "event_date": "2016-07-15T12:00:00Z",
+      "event_period": "Summer 2016",
+      "release": {
+        "title": "Black Panther",
+        "year": 2018,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2016): tchalla returns to wakanda"
+      },
+      "state_changes": {
+        "characters/tchalla.json": {
+          "status": "active",
+          "affiliation": "Wakanda"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ],
+      "certainty": "Placed in 2016 by the Official Timeline book; older 2017 placements conflict with this source."
+    },
+    {
+      "id": "evt-2016-homecoming",
+      "title": "Peter Parker returns to Queens after the airport battle",
+      "universe": "earth-616",
+      "event_date": "2016-10-15T12:00:00Z",
+      "event_period": "Autumn 2016",
+      "release": {
+        "title": "Spider-Man: Homecoming",
+        "year": 2017,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2016): peter parker returns to queens"
+      },
+      "state_changes": {
+        "characters/peter-parker.json": {
+          "status": "active",
+          "identity": "Spider-Man",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2016-doctor-strange",
+      "title": "Stephen Strange begins training at Kamar-Taj",
+      "universe": "earth-616",
+      "event_date": "2016-12-15T12:00:00Z",
+      "event_period": "2016–2017; training begins in autumn 2016 and the story continues into 2017",
+      "release": {
+        "title": "Doctor Strange",
+        "year": 2016,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2016): stephen strange begins sorcerer training"
+      },
+      "state_changes": {
+        "characters/stephen-strange.json": {
+          "status": "active",
+          "identity": "Sorcerer",
+          "affiliation": "Masters of the Mystic Arts"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2017-ragnarok",
+      "title": "Ragnarok destroys Asgard",
+      "universe": "earth-616",
+      "event_date": "2017-10-15T12:00:00Z",
+      "event_period": "Autumn 2017",
+      "release": {
+        "title": "Thor: Ragnarok",
+        "year": 2017,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2017): ragnarok destroys asgard"
+      },
+      "state_changes": {
+        "characters/thor.json": {
+          "status": "active",
+          "affiliation": "Asgardian refugees"
+        },
+        "artifacts/mjolnir.json": {
+          "custodian": "none",
+          "location": "destroyed on Asgard",
+          "status": "destroyed"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2018-ant-man-and-wasp",
+      "title": "Scott Lang and Hope van Dyne enter the Quantum Realm",
+      "universe": "earth-616",
+      "event_date": "2018-04-15T12:00:00Z",
+      "event_period": "Spring 2018; the post-credit scene overlaps Thanos's Snap",
+      "chronology_order": 0,
+      "release": {
+        "title": "Ant-Man and the Wasp",
+        "year": 2018,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2018): enter the quantum realm"
+      },
+      "state_changes": {
+        "characters/scott-lang.json": {
+          "status": "trapped in the Quantum Realm",
+          "identity": "Ant-Man",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2018-infinity-war",
+      "title": "Thanos completes the Snap",
+      "universe": "earth-616",
+      "event_date": "2018-04-15T12:00:00Z",
+      "event_period": "Spring 2018",
+      "chronology_order": 1,
+      "release": {
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2018): thanos completes the snap"
+      },
+      "state_changes": {
+        "characters/tony-stark.json": {
+          "status": "survived the Snap",
+          "affiliation": "Avengers"
+        },
+        "artifacts/infinity-gauntlet.json": {
+          "status": "used",
+          "custodian": "Thanos",
+          "location": "Earth-616"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2023-endgame",
+      "title": "The Avengers reverse the Snap and defeat Thanos",
+      "universe": "earth-616",
+      "event_date": "2023-10-15T12:00:00Z",
+      "event_period": "2018–Autumn 2023; most of the story takes place five years after the Snap",
+      "chronology_order": 0,
+      "release": {
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2023): reverse the snap and defeat thanos"
+      },
+      "state_changes": {
+        "characters/tony-stark.json": {
+          "status": "deceased",
+          "affiliation": "Avengers"
+        },
+        "characters/scott-lang.json": {
+          "status": "active",
+          "identity": "Ant-Man",
+          "affiliation": "Avengers"
+        },
+        "artifacts/infinity-gauntlet.json": {
+          "status": "used",
+          "custodian": "none",
+          "location": "Earth-616"
+        }
+      },
+      "tags": [
+        "milestone/endgame"
+      ],
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2023-wandavision",
+      "title": "Wanda Maximoff creates the Westview Hex",
+      "universe": "earth-616",
+      "event_date": "2023-10-15T12:00:00Z",
+      "event_period": "Autumn 2023; after Avengers: Endgame",
+      "chronology_order": 1,
+      "release": {
+        "title": "WandaVision",
+        "year": 2021,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2023): wanda creates the westview hex"
+      },
+      "state_changes": {
+        "characters/wanda-maximoff.json": {
+          "status": "active",
+          "identity": "Scarlet Witch",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
     }
   ]
 }
