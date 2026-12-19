@@ -21,6 +21,8 @@
         "title": {"type": "string", "minLength": 1},
         "universe": {"type": "string", "minLength": 1},
         "event_date": {"type": "string", "format": "date-time"},
+        "event_period": {"type": "string", "description": "Human-readable source period; event_date may be a normalization midpoint when canon is less precise."},
+        "chronology_order": {"type": "integer", "minimum": 0, "description": "Tie-break for events with the same normalized event_date; not necessarily a causal ordering."},
         "release_date": {"type": "string", "format": "date"},
         "recorded_at": {"type": "string", "format": "date-time"},
         "release": {
