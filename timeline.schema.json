@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/xdutsuay/mcu-git-chronology/blob/main/timeline.schema.json",
+  "title": "MCU Git Chronology timeline",
+  "type": "object",
+  "required": ["schema_version", "project", "events"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "project": {"const": "mcu-git-chronology"},
+    "events": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/event"}
+    }
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "required": ["id", "title", "universe", "event_date", "release", "git", "state_changes"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^evt-[a-z0-9-]+$"},
+        "title": {"type": "string", "minLength": 1},
+        "universe": {"type": "string", "minLength": 1},
+        "event_date": {"type": "string", "format": "date-time"},
+        "release_date": {"type": "string", "format": "date"},
+        "recorded_at": {"type": "string", "format": "date-time"},
+        "release": {
+          "type": "object",
+          "required": ["title", "year"],
+          "properties": {
+            "title": {"type": "string"},
+            "year": {"type": "integer", "minimum": 1900},
+            "phase": {"type": "integer", "minimum": 1}
+          },
+          "additionalProperties": false
+        },
+        "git": {
+          "type": "object",
+          "required": ["branch", "action", "message"],
+          "properties": {
+            "branch": {"type": "string", "minLength": 1},
+            "action": {"enum": ["commit", "branch", "merge", "tag", "timeline_divergence"]},
+            "message": {"type": "string", "minLength": 1}
+          },
+          "additionalProperties": false
+        },
+        "state_changes": {"type": "object", "additionalProperties": {"type": "object"}},
+        "parent_events": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "source_branches": {"type": "array", "items": {"type": "string"}},
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "sources": {"type": "array", "items": {"type": "object", "required": ["type", "title"], "properties": {"type": {"type": "string"}, "title": {"type": "string"}, "url": {"type": "string", "format": "uri"}}, "additionalProperties": false}},
+        "certainty": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

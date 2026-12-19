@@ -39,6 +39,7 @@ The planned generator and validator are being written in Anthropic's Rattle, wit
 
 Corrections and additions should identify the source title and explain chronology assumptions. Keep uncertain dates explicit and avoid inventing canon. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Search terms
+## Project files
 
-Marvel Cinematic Universe timeline, MCU chronology, MCU timeline branches, Git history visualization, Git learning project, multiverse timeline, Rattle programming language, data-driven timeline.
+- [`timeline.schema.json`](timeline.schema.json) describes the event format.
+- [`rattle/src/lib.rs`](rattle/src/lib.rs) starts the Rattle implementation.
