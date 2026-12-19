@@ -19,7 +19,7 @@ git tag --list                        # inspect story milestones
 git reflog                            # inspect local reference movements
 ```
 
-The dataset currently covers major story anchors from *Captain America: The First Avenger* through *WandaVision*, plus the Loki escape divergence. The [story-order guide](docs/story-order.md) explains how to follow those anchors. This is a model for learning, not a claim to encode every MCU event or settle disputed chronology.
+The dataset currently covers 58 major story anchors from *Captain America: The First Avenger* through the reported 2028 MCU crossover period, including the Loki escape divergence and separate-universe stories. The [story-order guide](docs/story-order.md) explains how to follow those anchors. This is a model for learning, not a claim to encode every MCU event or settle disputed chronology.
 
 ## Data model
 
@@ -45,4 +45,5 @@ Corrections and additions should identify the source title and explain chronolog
 - [`docs/story-order.md`](docs/story-order.md) summarizes the current in-universe order.
 - [`watch-order.json`](watch-order.json) records the reported 69-title Disney+ Complete Timeline viewing order.
 - [`docs/chronology-sources.md`](docs/chronology-sources.md) explains sources and date handling.
+- [`characters/`](characters/) and [`artifacts/`](artifacts/) contain the latest state snapshots represented by the event data.
 - [`rattle/src/lib.rs`](rattle/src/lib.rs) starts the Rattle implementation.

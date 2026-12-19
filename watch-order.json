@@ -2,7 +2,7 @@
   "schema_version": 1,
   "order_name": "Reported Disney+ Complete Timeline order",
   "checked_at": "2026-12-20",
-  "scope_note": "Title-level viewing order reported for Disney+'s MCU Complete Timeline. Series are not split by episode or season. This is a watch-order reference, not a set of exact in-universe event timestamps.",
+  "scope_note": "Title-level viewing order reported for Disney's MCU Complete Timeline. Series are not split by episode or season. This is a watch-order reference, not a set of exact in-universe event timestamps. The reported list ends at VisionQuest and does not yet place the newly released Avengers: Doomsday.",
   "sources": [
     {
       "title": "The Direct: Disney+ timeline order after VisionQuest",
