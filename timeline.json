@@ -869,6 +869,604 @@
           "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
         }
       ]
+    },
+    {
+      "id": "evt-2024-deadpool-wolverine",
+      "title": "Deadpool is recruited by the TVA",
+      "universe": "earth-10005",
+      "event_date": "2024-03-15T12:00:00Z",
+      "event_period": "March 2024 opening; later story crosses TVA and multiverse settings",
+      "release": {
+        "title": "Deadpool & Wolverine",
+        "year": 2024,
+        "phase": 5
+      },
+      "git": {
+        "branch": "universe/earth-10005",
+        "action": "timeline_divergence",
+        "message": "branch(2024): deadpool is recruited by the tva"
+      },
+      "state_changes": {},
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ],
+      "certainty": "Separate universe; the title's Disney+ watch position is later than its opening in-universe date."
+    },
+    {
+      "id": "evt-2024-shang-chi",
+      "title": "Shang-Chi confronts the Ten Rings legacy",
+      "universe": "earth-616",
+      "event_date": "2024-04-15T12:00:00Z",
+      "event_period": "Spring 2024",
+      "chronology_order": 0,
+      "release": {
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "year": 2021,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2024): shang-chi confronts the ten rings"
+      },
+      "state_changes": {
+        "characters/shang-chi.json": {
+          "status": "active",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2024-falcon-winter-soldier",
+      "title": "Sam Wilson and Bucky Barnes stop the Flag Smashers",
+      "universe": "earth-616",
+      "event_date": "2024-05-15T12:00:00Z",
+      "event_period": "Spring–Summer 2024",
+      "release": {
+        "title": "The Falcon and the Winter Soldier",
+        "year": 2021,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2024): sam wilson takes up the shield"
+      },
+      "state_changes": {
+        "characters/sam-wilson.json": {
+          "status": "active",
+          "identity": "Captain America",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2024-far-from-home",
+      "title": "Peter Parker travels to Europe after the Blip",
+      "universe": "earth-616",
+      "event_date": "2024-07-15T12:00:00Z",
+      "event_period": "Summer 2024",
+      "chronology_order": 0,
+      "release": {
+        "title": "Spider-Man: Far From Home",
+        "year": 2019,
+        "phase": 3
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2024): peter parker travels to europe"
+      },
+      "state_changes": {
+        "characters/peter-parker.json": {
+          "status": "active",
+          "identity": "Spider-Man",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2024-eternals-emergence",
+      "title": "The Eternals prevent the Emergence",
+      "universe": "earth-616",
+      "event_date": "2024-10-15T12:00:00Z",
+      "event_period": "Autumn 2024; the film also depicts events beginning around 5000 BCE",
+      "chronology_order": 0,
+      "release": {
+        "title": "Eternals",
+        "year": 2021,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2024): stop the emergence"
+      },
+      "state_changes": {},
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ],
+      "certainty": "The main-story anchor is 2024; ancient Eternals history is not yet represented as a dated Git event."
+    },
+    {
+      "id": "evt-2024-no-way-home",
+      "title": "Peter Parker's identity is erased from public memory",
+      "universe": "earth-616",
+      "event_date": "2024-10-15T12:00:00Z",
+      "event_period": "Summer–Autumn 2024",
+      "chronology_order": 1,
+      "release": {
+        "title": "Spider-Man: No Way Home",
+        "year": 2021,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2024): erase peter parker from public memory"
+      },
+      "state_changes": {
+        "characters/peter-parker.json": {
+          "status": "active",
+          "identity": "Spider-Man",
+          "affiliation": "independent",
+          "public_identity": "unknown"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2024-multiverse-of-madness",
+      "title": "Stephen Strange confronts incursions across realities",
+      "universe": "earth-616",
+      "event_date": "2024-10-15T12:00:00Z",
+      "event_period": "Autumn 2024",
+      "chronology_order": 2,
+      "release": {
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2024): confront the multiverse incursions"
+      },
+      "state_changes": {
+        "characters/stephen-strange.json": {
+          "status": "active",
+          "identity": "Sorcerer",
+          "affiliation": "Masters of the Mystic Arts"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2024-hawkeye",
+      "title": "Clint Barton and Kate Bishop stop the Tracksuit Mafia",
+      "universe": "earth-616",
+      "event_date": "2024-12-15T12:00:00Z",
+      "event_period": "Winter 2024",
+      "release": {
+        "title": "Hawkeye",
+        "year": 2021,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2024): kate bishop joins hawkeye"
+      },
+      "state_changes": {
+        "characters/kate-bishop.json": {
+          "status": "active",
+          "identity": "Hawkeye",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-moon-knight",
+      "title": "Marc Spector and Steven Grant confront Ammit",
+      "universe": "earth-616",
+      "event_date": "2025-04-15T12:00:00Z",
+      "event_period": "Spring 2025",
+      "chronology_order": 0,
+      "release": {
+        "title": "Moon Knight",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): moon knight confronts ammit"
+      },
+      "state_changes": {
+        "characters/marc-spector.json": {
+          "status": "active",
+          "identity": "Moon Knight",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-wakanda-forever",
+      "title": "Wakanda mourns T'Challa and faces Talokan",
+      "universe": "earth-616",
+      "event_date": "2025-04-15T12:00:00Z",
+      "event_period": "Spring 2025; T'Challa's death is described as occurring about a year earlier",
+      "chronology_order": 1,
+      "release": {
+        "title": "Black Panther: Wakanda Forever",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): wakanda faces talokan"
+      },
+      "state_changes": {
+        "characters/tchalla.json": {
+          "status": "deceased",
+          "affiliation": "Wakanda"
+        },
+        "characters/shuri.json": {
+          "status": "active",
+          "identity": "Black Panther",
+          "affiliation": "Wakanda"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-echo",
+      "title": "Maya Lopez confronts the Kingpin's legacy",
+      "universe": "earth-616",
+      "event_date": "2025-05-15T12:00:00Z",
+      "event_period": "After Hawkeye; year-level placement follows the current Disney+ order and secondary chronology",
+      "release": {
+        "title": "Echo",
+        "year": 2024,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): maya lopez returns to oklahoma"
+      },
+      "state_changes": {
+        "characters/maya-lopez.json": {
+          "status": "active",
+          "identity": "Echo",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-she-hulk",
+      "title": "Jennifer Walters becomes She-Hulk",
+      "universe": "earth-616",
+      "event_date": "2025-06-15T12:00:00Z",
+      "event_period": "Spring–Autumn 2025; her origin episode begins in autumn 2024",
+      "release": {
+        "title": "She-Hulk: Attorney at Law",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): jennifer walters becomes she-hulk"
+      },
+      "state_changes": {
+        "characters/jennifer-walters.json": {
+          "status": "active",
+          "identity": "She-Hulk",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-ms-marvel",
+      "title": "Kamala Khan discovers her powers",
+      "universe": "earth-616",
+      "event_date": "2025-09-15T12:00:00Z",
+      "event_period": "Autumn 2025",
+      "release": {
+        "title": "Ms. Marvel",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): kamala khan discovers her powers"
+      },
+      "state_changes": {
+        "characters/kamala-khan.json": {
+          "status": "active",
+          "identity": "Ms. Marvel",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-love-and-thunder",
+      "title": "Thor and Jane Foster face Gorr",
+      "universe": "earth-616",
+      "event_date": "2025-09-15T12:00:00Z",
+      "event_period": "Autumn 2025; placement is approximate",
+      "chronology_order": 1,
+      "release": {
+        "title": "Thor: Love and Thunder",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): thor and jane face gorr"
+      },
+      "state_changes": {
+        "characters/thor.json": {
+          "status": "active",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-ironheart",
+      "title": "Riri Williams returns to Chicago",
+      "universe": "earth-616",
+      "event_date": "2025-10-15T12:00:00Z",
+      "event_period": "2025; set months after Black Panther: Wakanda Forever",
+      "release": {
+        "title": "Ironheart",
+        "year": 2025,
+        "phase": 5
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): riri williams returns to chicago"
+      },
+      "state_changes": {
+        "characters/riri-williams.json": {
+          "status": "active",
+          "identity": "Ironheart",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "chronology-cross-check",
+          "title": "MCU chronological order, via GamesRadar+",
+          "url": "https://www.gamesradar.com/mcu-timeline-marvel-movies-tv-shows/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-werewolf-by-night",
+      "title": "Jack Russell transforms during the Bloodstone hunt",
+      "universe": "earth-616",
+      "event_date": "2025-10-15T12:00:00Z",
+      "event_period": "Autumn 2025; approximate placement",
+      "chronology_order": 1,
+      "release": {
+        "title": "Werewolf by Night",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): jack russell survives the bloodstone hunt"
+      },
+      "state_changes": {
+        "characters/jack-russell.json": {
+          "status": "active",
+          "identity": "Werewolf",
+          "affiliation": "independent"
+        }
+      },
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
+    },
+    {
+      "id": "evt-2025-guardians-holiday",
+      "title": "The Guardians celebrate Christmas on Knowhere",
+      "universe": "earth-616",
+      "event_date": "2025-12-15T12:00:00Z",
+      "event_period": "Winter 2025",
+      "release": {
+        "title": "The Guardians of the Galaxy Holiday Special",
+        "year": 2022,
+        "phase": 4
+      },
+      "git": {
+        "branch": "main",
+        "action": "commit",
+        "message": "feat(2025): celebrate christmas on knowhere"
+      },
+      "state_changes": {},
+      "sources": [
+        {
+          "type": "official-timeline-summary",
+          "title": "Marvel official timeline periods, via Digital Spy",
+          "url": "https://www.digitalspy.com/movies/a45640277/marvel-timeline-mcu/"
+        },
+        {
+          "type": "current-watch-order",
+          "title": "Reported Disney+ Complete Timeline order",
+          "url": "https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1"
+        }
+      ]
     }
   ]
 }
