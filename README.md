@@ -19,7 +19,7 @@ git tag --list                        # inspect story milestones
 git reflog                            # inspect local reference movements
 ```
 
-The initial dataset is intentionally small. It covers key anchors from *Captain America: The First Avenger*, *Captain Marvel*, *Iron Man*, *The Avengers*, and the Loki escape divergence. It is a model for learning, not a claim to encode every MCU event or settle disputed chronology.
+The dataset currently covers major story anchors from *Captain America: The First Avenger* through *WandaVision*, plus the Loki escape divergence. The [story-order guide](docs/story-order.md) explains how to follow those anchors. This is a model for learning, not a claim to encode every MCU event or settle disputed chronology.
 
 ## Data model
 
@@ -42,4 +42,6 @@ Corrections and additions should identify the source title and explain chronolog
 ## Project files
 
 - [`timeline.schema.json`](timeline.schema.json) describes the event format.
+- [`docs/story-order.md`](docs/story-order.md) summarizes the current in-universe order.
+- [`docs/chronology-sources.md`](docs/chronology-sources.md) explains sources and date handling.
 - [`rattle/src/lib.rs`](rattle/src/lib.rs) starts the Rattle implementation.
